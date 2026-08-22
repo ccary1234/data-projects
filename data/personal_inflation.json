@@ -1,0 +1,25 @@
+{
+ "items": [
+  {
+   "key": "dude_wipes",
+   "label": "Dude Wipes (240ct)",
+   "points": [
+    {
+     "date": "2026-08-22",
+     "value": 10.97
+    }
+   ]
+  },
+  {
+   "key": "stl_gas",
+   "label": "Gasoline - STL Metro (gal)",
+   "points": [
+    {
+     "date": "2026-08-22",
+     "value": 3.84
+    }
+   ]
+  }
+ ],
+ "updated": "2026-08-22"
+}
