@@ -7,6 +7,10 @@
     {
      "date": "2026-08-22",
      "value": 10.97
+    },
+    {
+     "date": "2026-08-23",
+     "value": 17.97
     }
    ]
   },
@@ -17,9 +21,63 @@
     {
      "date": "2026-08-22",
      "value": 3.84
+    },
+    {
+     "date": "2026-08-23",
+     "value": 3.83
+    }
+   ]
+  },
+  {
+   "key": "ground_beef",
+   "label": "Organic Ground Beef 93/7 (1lb)",
+   "points": [
+    {
+     "date": "2026-08-23",
+     "value": 4.12
+    }
+   ]
+  },
+  {
+   "key": "olive_oil",
+   "label": "Mina Olive Oil (16.9oz)",
+   "points": [
+    {
+     "date": "2026-08-23",
+     "value": 20.42
+    }
+   ]
+  },
+  {
+   "key": "medjool_dates",
+   "label": "Medjool Dates (16oz)",
+   "points": [
+    {
+     "date": "2026-08-23",
+     "value": 24.97
+    }
+   ]
+  },
+  {
+   "key": "whey_protein",
+   "label": "Ascent Whey Protein (2lb)",
+   "points": [
+    {
+     "date": "2026-08-23",
+     "value": 27.98
+    }
+   ]
+  },
+  {
+   "key": "blueberries",
+   "label": "Jumbo Blueberries (9.8oz)",
+   "points": [
+    {
+     "date": "2026-08-23",
+     "value": 34.99
     }
    ]
   }
  ],
- "updated": "2026-08-22"
+ "updated": "2026-08-23"
 }
